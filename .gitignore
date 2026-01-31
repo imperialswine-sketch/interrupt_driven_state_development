@@ -1,0 +1,42 @@
+# Build directories
+build/
+cmake_build/
+.cmake/
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeUserPresets.json
+.cmake.lock
+
+# Python/Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+.directory
+
+# Temporary files
+*.tmp
+*.log
+
+# Keep settings
+!.settings
